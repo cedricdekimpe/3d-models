@@ -2,6 +2,11 @@
 
 Source of the model: one Python script that writes the two STL files.
 
+Ready to print, with photos:
+
+- [MakerWorld](https://makerworld.com/en/models/3774123-gridfinity-1x1-honeycomb-stand-for-small-remotes) (with a Bambu Lab print profile)
+- [Thingiverse](https://www.thingiverse.com/thing:7448019)
+
     pip install numpy manifold3d
     python3 holder.py
 
