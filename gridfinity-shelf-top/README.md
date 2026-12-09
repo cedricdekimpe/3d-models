@@ -4,6 +4,10 @@ A one-piece Gridfinity baseplate that rests on the six 19 mm dowels of samuelge'
 [Modular Desk Shelf](https://makerworld.com/en/models/2411775), through six grooves in its
 underside. Two sizes: 4x4 (198 mm between the walls) and 2x4 (103 mm).
 
+Print files and photos:
+[MakerWorld](https://makerworld.com/en/models/3780271-gridfinity-top-for-modular-desk-shelf-4x4-2x4),
+[Thingiverse](https://www.thingiverse.com/thing:7448561).
+
 One Python script writes the two STL files and a fit test:
 
     pip install numpy manifold3d
